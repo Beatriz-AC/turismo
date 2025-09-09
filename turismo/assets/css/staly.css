@@ -1,0 +1,273 @@
+  @import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+
+  :root {
+    --cor-fundo: #f5f5f5;
+    --cor-texto: #070707;
+    --cor-header: #5cffe6;
+    --cor-header-texto: #000;
+    --cor-link: #000;
+    --cor-link-hover: underline;
+    --cor-tag-fundo: #5cffe6;
+    --cor-tag-texto: #fff;
+    --cor-titulo-artigo: #4e342e;
+    --cor-cidade-titulo: #1deecf;
+    --cor-borda-img: #ddd;
+    --cor-card-fundo: #f9f9f9;
+    --cor-card-borda: #ddd;
+    --cor-preco-principal: #1ce6c7;
+    --cor-preco-destaque: #e76f51;
+    --cor-footer: #a5efe4;
+    --cor-footer-texto: #000;
+    --padding-header: 15px 30px;
+    --padding-main: 20px 40px;
+    --gap-main: 20px;
+    --fonte-padrao: Arial, sans-serif;
+    --fonte-logo: "Story Script", sans-serif;
+    --fonte-cidade: "Epunda Slab", serif;
+  }
+
+  body,
+  h1,
+  h2,
+  h3,
+  p,
+  ul {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: var(--fonte-padrao);
+    line-height: 1.6;
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    padding: 20px;
+  }
+
+  header {
+    background-color: var(--cor-header); 
+    color: var(--cor-header-texto);
+    padding: var(--padding-header);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-size: 24px;
+    font-family: var(--fonte-logo);
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+
+  nav a {
+    color: var(--cor-link);
+    text-decoration: none;
+    font-family: var(--fonte-logo);
+    font-weight: 400;
+  }
+
+  nav a:hover {
+    text-decoration: var(--cor-link-hover);
+  }
+
+  main {
+  display: grid;
+  gap: var(--padding-padrao);
+  padding: var(--padding-padrao);
+  }
+
+  section article {
+    margin-bottom: 20px;
+  }
+
+  .tag {
+    background: var(--cor-tag-fundo);
+    color: var(--cor-tag-texto);
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+
+  article h1 {
+    margin: 15px 0;
+    font-size: 28px;
+    color: var(--cor-titulo-artigo);
+  }
+
+  article img {
+    width: 100%;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda-img);
+  }
+
+  .cidades {
+    margin-top: 40px;
+  }
+
+  .cidade {
+    margin-bottom: 30px;
+  }
+
+  .cidade h2 {
+    font-size: 24px;
+    color: var(--cor-cidade-titulo);
+    margin-bottom: 10px;
+  }
+
+  .cidade img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+
+  .cidade p {
+    font-size: 16px;
+    color: var(--cor-texto);
+    font-family: var(--fonte-cidade);
+  }
+
+
+  .divider {
+    height: 2px;
+    background: linear-gradient(to right, var(--cor-header), transparent);
+    margin: 30px 0;
+    border-radius: 2px;
+  }
+
+
+  aside .card {
+    background: var(--cor-card-fundo);
+    border: 1px solid var(--cor-card-borda);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+  }
+
+  footer {
+    background: var(--cor-footer);
+    color: var(--cor-footer-texto);
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+  }
+
+  .precos {
+    text-align: center;
+  }
+
+  .precos h2 {
+    margin-bottom: 20px;
+    color: var(--cor-texto);
+  }
+
+  .tabela-precos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .plano {
+    background: white;
+    border-radius: 10px;
+    width: 250px;
+    padding: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+
+  .plano img {
+    width: 50px;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 4px;
+  }
+
+  .plano h3 {
+    margin: 10px 0 5px;
+    color: var(--cor-preco-principal);
+  }
+
+  .plano strong {
+    color: var(--cor-preco-destaque);
+  }
+
+  .submit {
+    background-color: var(--cor-header);
+  }
+
+
+  @media (max-width: 1024px) {
+    main {
+      grid-template-columns: 1fr;
+      padding: 20px;
+    }
+
+    header {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    nav ul {
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .cidade img {
+      max-height: 250px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    body {
+      padding: 10px;
+    }
+
+    header {
+      padding: 10px 15px;
+    }
+
+    .logo {
+      font-size: 20px;
+    }
+
+    nav ul {
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    article h1 {
+      font-size: 22px;
+    }
+
+    .cidade h2 {
+      font-size: 20px;
+    }
+
+    .cidade p {
+      font-size: 14px;
+    }
+
+    .tabela-precos {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .plano {
+      width: 90%;
+    }
+  }
+  
